@@ -1,0 +1,69 @@
+Exercise: NumPy Basics
+
+Array Initialization - Single Dimension:
+Create a 1D NumPy array with the following values: [3, 8, 12, 5, 10].
+Print the array.
+
+Array Initialization - Multi Dimension:
+Create a 2D NumPy array with the following values:
+lua
+Copy code
+[[5, 10, 15, 20], 
+ [25, 30, 35, 40]]
+Print the array.
+
+Generate Arrays:
+Create a NumPy array with values ranging from 0 to 20.
+Create another NumPy array with 10 equally spaced values between 1 and 7.
+Print both arrays.
+
+Array Properties:
+For the array created in Step 2, display:
+The number of dimensions.
+The size of each element in bytes.
+The data type of the elements.
+The total number of elements in the array.
+The shape of the array.
+
+Array Reshaping:
+Reshape the array from Step 2 into a 4x2 array.
+Print the reshaped array.
+
+Array Slicing:
+Using the reshaped array from Step 5, perform the following:
+Slice and print the element from the first row and second column.
+Slice and print all the elements from the second column across all rows.
+
+Array Value Operations:
+Create a new 1D NumPy array: [3, 15, 27, 9, 33, 21, 12].
+Find and print the minimum, maximum, and sum of the elements in this array.
+
+Array Arithmetic Operations:
+Create two 1D arrays x = [3, 6, 9, 12] and y = [2, 4, 6, 8].
+Perform and print the results of the following element-wise operations:
+Addition (x + y)
+Subtraction (x - y)
+Multiplication (x * y)
+Division (x / y)
+Calculate the square root of each element in x.
+Find the standard deviation of x.
+
+Stacking and Flattening Arrays:
+
+Create two 2D arrays:
+lua
+Copy code
+[[1, 2, 3, 4], 
+ [5, 6, 7, 8]]
+and
+lua
+Copy code
+[[9, 10, 11, 12], 
+ [13, 14, 15, 16]]
+Stack the arrays vertically and print the result.
+Stack the arrays horizontally and print the result.
+Flatten the first array into a 1D array and print it.
+
+Bonus Challenge:
+Create a random 3x3 matrix with values ranging between 0 and 1.
+Normalize the matrix (so that the sum of all elements equals 1).
